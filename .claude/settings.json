@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl http://localhost:*)",
+      "Bash(curl -s *)",
+      "Bash(curl.exe *)",
+      "Bash(until grep *)",
+      "Bash(until curl *)"
+    ]
+  }
+}

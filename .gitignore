@@ -1,0 +1,63 @@
+# ─── Node / Next.js ──────────────────────────────────
+**/node_modules
+**/.next
+**/out
+**/.turbo
+**/.swc
+**/tsconfig.tsbuildinfo
+**/next-env.d.ts
+
+# ─── Build & dev artifacts ──────────────────────────
+**/.dev-server.log
+**/.dev-server.err.log
+**/dist
+**/build
+
+# ─── Secrets — NEVER commit ─────────────────────────
+**/.env
+**/.env.local
+**/.env.*.local
+**/.env.development
+**/.env.production
+.envrc
+
+# ─── OS / editor cruft ──────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json.example
+.idea/
+
+# ─── Project-specific exclusions ────────────────────
+
+# Raw source assets — too large for git, stored out-of-tree.
+ASSETS/
+
+# Pre-optimize image backups — recreated by scripts/optimize-images.mjs
+web/_originals-backup/
+
+# Original buildout-kit zip (the unzipped version is tracked)
+TORONTO-HAIR-buildout-kit.zip
+
+# Local screenshot scratch
+SCREENSHOTS/
+
+# ─── Logs ───────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ─── Misc ───────────────────────────────────────────
+coverage/
+*.tgz
+.cache/
+
+# ─── Claude Code (per-user local settings only) ─────
+.claude/settings.local.json
+
